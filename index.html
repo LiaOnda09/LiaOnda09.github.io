@@ -92,6 +92,17 @@ section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
 .kit dt{font-family:var(--serif);font-weight:600;color:var(--emerald)}
 .kit dd{color:var(--muted)}
 
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.1rem}
+.cert{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.35rem 1.5rem;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.cert:hover{transform:translateY(-3px);box-shadow:6px 6px 0 var(--blush);border-color:var(--emerald)}
+.cert-tag{display:inline-block;align-self:flex-start;background:var(--blush);color:var(--ink);font-size:.78rem;font-weight:600;padding:.2rem .7rem;border-radius:999px}
+.cert-tag.pro{background:var(--emerald);color:#fff}
+.cert h3{font-size:1.25rem;margin-top:.55rem}
+.cert p{color:var(--muted);font-size:.93rem;margin-top:.35rem}
+.cert-foot{display:flex;justify-content:space-between;align-items:center;padding-top:.8rem;border-top:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.cert-link{color:var(--emerald);font-weight:600;text-decoration:none}
+.cert-link:hover{text-decoration:underline}
+
 .contact{position:relative;overflow:hidden;background-color:var(--emerald);color:var(--paper);border-radius:36px;padding:clamp(2rem,6vw,4.5rem);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 14px)}
 .contact h2{font-size:clamp(2.4rem,6.5vw,4.8rem);max-width:12ch;position:relative}
 .contact p,.contact .cta{position:relative}
@@ -130,7 +141,7 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
 .contact .btn:hover{background:#fff;border-color:#fff}
 .contact .btn.line:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 @supports (animation-timeline:view()){
-  .sh,.case,.about>div,.contact h2,.contact p,.contact .cta{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  .sh,.case,.about>div,.cert,.contact h2,.contact p,.contact .cta{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
   .cvine .draw{animation:draw linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -144,7 +155,7 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
 
 <header><div class="wrap"><nav aria-label="Main">
   <a class="logo" href="#top" aria-label="Julia Onda, home">Julia Onda</a>
-  <ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li></ul>
 </nav></div></header>
 
 <main id="top">
@@ -214,9 +225,9 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
       <div class="frame"><div class="bar"><i></i><i></i><i></i></div>
         <figure class="slide s1"><img src="images/thesis-1.png" alt="Thesis Archive page"><a class="expand" href="images/thesis-1.png" target="_blank" rel="noopener" aria-label="Open screen 1 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
         <figure class="slide s2"><img src="images/thesis-2.png" alt="Approved HTE records page"><a class="expand" href="images/thesis-2.png" target="_blank" rel="noopener" aria-label="Open screen 2 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
-        <figure class="slide s3"><img src="images/thesis-3.png" alt="Student dashboard"><a class="expand" href="images/thesis-3.png" target="_blank" rel="noopener" aria-label="Open screen 3 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
+        <figure class="slide s3"><img src="images/thesis-3.png" alt="Faculty Thesis Archive page"><a class="expand" href="images/thesis-3.png" target="_blank" rel="noopener" aria-label="Open screen 3 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
       </div>
-      <p class="cap c1" aria-live="polite"><b>1 of 3. Student Dashboard:</b> thesis status and account details for students.</p><p class="cap c2" aria-live="polite"><b>2 of 3. Approved HTE Records:</b> filter by program, school year, and semester, then preview or download documents and certificates.</p><p class="cap c3" aria-live="polite"><b>3 of 3. Thesis Archive:</b> search and browse approved theses.</p>
+      <p class="cap c1" aria-live="polite"><b>1 of 3. Thesis Archive:</b> search and browse approved theses.</p><p class="cap c2" aria-live="polite"><b>2 of 3. Approved HTE Records:</b> filter by program, school year, and semester, then preview or download documents and certificates.</p><p class="cap c3" aria-live="polite"><b>3 of 3. Faculty Thesis Archive:</b> search, filter, read abstracts, and view or download approved student research papers.</p>
       <div class="thumbs"><label for="t1"><img src="images/thesis-1.png" alt=""></label><label for="t2"><img src="images/thesis-2.png" alt=""></label><label for="t3"><img src="images/thesis-3.png" alt=""></label></div>
     </div>
   </article>
@@ -237,7 +248,7 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
         <figure class="slide s2"><img src="images/acadex-2.png" alt="Acadex Audit Trail page"><a class="expand" href="images/acadex-2.png" target="_blank" rel="noopener" aria-label="Open screen 2 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
         <figure class="slide s3"><img src="images/acadex-3.png" alt="Acadex Settings page with dark mode toggle"><a class="expand" href="images/acadex-3.png" target="_blank" rel="noopener" aria-label="Open screen 3 full size" title="Open full size"><svg aria-hidden="true"><use href="#expand"/></svg></a></figure>
       </div>
-      <p class="cap c1" aria-live="polite"><b>1 of 3. Audit Trail:</b> track system activity and filter it by action type.</p><p class="cap c2" aria-live="polite"><b>2 of 3. Complaints:</b> review reported items and filter them by status.</p><p class="cap c3" aria-live="polite"><b>3 of 3. Settings:</b> a dark mode option.</p>
+      <p class="cap c1" aria-live="polite"><b>1 of 3. Complaints:</b> review reported items and filter them by status.</p><p class="cap c2" aria-live="polite"><b>2 of 3. Audit Trail:</b> track system activity and filter it by action type.</p><p class="cap c3" aria-live="polite"><b>3 of 3. Settings:</b> a dark mode option.</p>
       <div class="thumbs"><label for="a1"><img src="images/acadex-1.png" alt=""></label><label for="a2"><img src="images/acadex-2.png" alt=""></label><label for="a3"><img src="images/acadex-3.png" alt=""></label></div>
     </div>
   </article>
@@ -257,6 +268,60 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
     <dt>Strengths</dt><dd>Teamwork, fast learner, attention to detail, communication</dd>
     <dt>Growing</dt><dd>Data entry and data handling, which I’m eager to practice more</dd>
   </dl></div>
+</div></section>
+
+<section id="certificates"><div class="wrap">
+  <div class="sh"><h2><svg class="mk" aria-hidden="true"><use href="#bloom"/></svg>Certificates &amp; workshops</h2><p>Technical capability certifications and workshops from Alibaba Cloud Academy and the PhilDev &amp; Wells Fargo SHE++ program.</p></div>
+  <div class="certs">
+    <article class="cert">
+      <div>
+        <span class="cert-tag pro">Capability Certification</span>
+        <h3>Alibaba Cloud Workspace</h3>
+        <p>Alibaba Cloud Academy • ID: ACFW351250700217445</p>
+      </div>
+      <div class="cert-foot"><span>Jul 2025</span><a class="cert-link" href="certificates/alibaba-cloud-workspace.png" target="_blank" rel="noopener">View Certificate →</a></div>
+    </article>
+    <article class="cert">
+      <div>
+        <span class="cert-tag">UI/UX &amp; Product</span>
+        <h3>Workshop on Design Thinking</h3>
+        <p>PhilDev &amp; Wells Fargo SHE++ (with Limitless Lab)</p>
+      </div>
+      <div class="cert-foot"><span>Jun 3, 2025</span><a class="cert-link" href="certificates/she-session-2.pdf" target="_blank" rel="noopener">View PDF →</a></div>
+    </article>
+    <article class="cert">
+      <div>
+        <span class="cert-tag">Cloud &amp; Systems</span>
+        <h3>Masterclass on Alibaba Cloud System</h3>
+        <p>PhilDev &amp; Wells Fargo SHE++ (with Alibaba Cloud PH)</p>
+      </div>
+      <div class="cert-foot"><span>Jun 30, 2025</span><a class="cert-link" href="certificates/she-alibaba-cloud.pdf" target="_blank" rel="noopener">View PDF →</a></div>
+    </article>
+    <article class="cert">
+      <div>
+        <span class="cert-tag">Strategy &amp; Innovation</span>
+        <h3>Strategic Foresight &amp; Intro to Technopreneurship</h3>
+        <p>PhilDev &amp; Wells Fargo SHE++ (with Limitless Lab)</p>
+      </div>
+      <div class="cert-foot"><span>Jun 4, 2025</span><a class="cert-link" href="certificates/she-session-3.pdf" target="_blank" rel="noopener">View PDF →</a></div>
+    </article>
+    <article class="cert">
+      <div>
+        <span class="cert-tag">Leadership</span>
+        <h3>Leadership and Technopreneurial Mindset</h3>
+        <p>PhilDev &amp; Wells Fargo SHE++ (with Agyle Brands)</p>
+      </div>
+      <div class="cert-foot"><span>Jun 2, 2025</span><a class="cert-link" href="certificates/she-session-1.pdf" target="_blank" rel="noopener">View PDF →</a></div>
+    </article>
+    <article class="cert">
+      <div>
+        <span class="cert-tag">Career Development</span>
+        <h3>LinkedIn and Online Presence Essentials</h3>
+        <p>PhilDev &amp; Wells Fargo SHE++ Webinar Series</p>
+      </div>
+      <div class="cert-foot"><span>Jun 11, 2025</span><a class="cert-link" href="certificates/she-linkedin.pdf" target="_blank" rel="noopener">View PDF →</a></div>
+    </article>
+  </div>
 </div></section>
 
 <section id="contact"><div class="wrap"><div class="contact">
