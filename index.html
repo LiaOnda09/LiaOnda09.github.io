@@ -10,7 +10,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..650;1,9..144,400..650&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Palette: emerald + blush on a warm white. */
 :root{--paper:#FBF9F6;--emerald:#0E6B4F;--ink:#0C2E24;--muted:#436157;--blush:#F5DCE2;--line:rgba(14,107,79,.2);
 --serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box;margin:0}
@@ -21,7 +20,6 @@ a{color:inherit}
 .wrap{width:min(1280px,100% - 2.5rem);margin-inline:auto}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.015em}
 .pin{background-image:repeating-linear-gradient(90deg,rgba(14,107,79,.09) 0 1px,transparent 1px 14px)}
-/* illustration parts (shared by every flower and leaf) */
 .pt{fill:var(--blush);stroke:var(--emerald);stroke-width:1.5}.ct{fill:var(--emerald)}
 .lf{fill:var(--emerald)}.lf.o{fill:none;stroke:var(--emerald);stroke-width:1.5}
 .mk{width:1.3rem;height:1.3rem;vertical-align:-.1em;margin-right:.55rem}
@@ -54,7 +52,6 @@ section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
 .sh h2{font-size:clamp(2.1rem,5vw,3.4rem)}
 .sh p{color:var(--muted);margin-top:.6rem;max-width:75ch}
 
-/* every project uses the same case-study layout */
 .case{display:grid;grid-template-columns:1fr;gap:1.8rem;align-items:start;padding:2.6rem 0;border-top:1px solid var(--line)}
 .case:first-of-type{border-top:0;padding-top:0}
 .info{max-width:100%}
@@ -67,7 +64,6 @@ section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
 .tags li{list-style:none;border:1px solid var(--line);border-radius:999px;padding:.1rem .8rem;font-size:.88rem}
 @media(max-width:860px){.case{grid-template-columns:1fr}}
 
-/* gallery with no JavaScript: radio buttons switch the screen */
 .gallery>input{position:absolute;opacity:0;pointer-events:none}
 .frame{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
 .bar{display:flex;gap:.35rem;padding:.55rem .8rem;background:var(--blush)}
@@ -107,7 +103,6 @@ section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
 @media(max-width:760px){.cvine{opacity:.35}}
 footer{padding:2rem 0;color:var(--muted);font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
-/* Motion (pure CSS): the vine draws itself, the flowers bloom, text rises into place */
 @keyframes draw{from{stroke-dasharray:1;stroke-dashoffset:1}to{stroke-dasharray:1;stroke-dashoffset:0}}
 @keyframes fade{from{opacity:0}}
 @keyframes up{from{opacity:0;transform:translateY(16px)}}
@@ -125,7 +120,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
 .portrait{animation:up 1s .15s ease-out both}
 .btn{transition:transform .2s,background .2s,color .2s}.btn:hover{transform:translateY(-2px)}
 .thumbs label{transition:opacity .2s,filter .2s,transform .2s}.thumbs label:hover{opacity:1;filter:none;transform:translateY(-3px)}
-/* Hover effects (on computers) */
 nav a:not(.logo){position:relative}
 nav a:not(.logo):after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--emerald);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 nav a:not(.logo):hover:after{transform:scaleX(1)}
@@ -135,7 +129,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
 .info h3{transition:color .2s}.case:hover .info h3{color:var(--emerald)}
 .contact .btn:hover{background:#fff;border-color:#fff}
 .contact .btn.line:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-/* Sections gently rise as you scroll (browsers that support it; others just show them) */
 @supports (animation-timeline:view()){
   .sh,.case,.about>div,.contact h2,.contact p,.contact .cta{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
   .cvine .draw{animation:draw linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
@@ -144,7 +137,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
 </style>
 </head>
 <body>
-<!-- Shared drawings: a flower (an anchor point in bloom) used across the page -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="bloom" viewBox="-20 -20 40 40"><g class="pt"><ellipse cx="0" cy="-9" rx="5.5" ry="9"/><ellipse cx="0" cy="-9" rx="5.5" ry="9" transform="rotate(72)"/><ellipse cx="0" cy="-9" rx="5.5" ry="9" transform="rotate(144)"/><ellipse cx="0" cy="-9" rx="5.5" ry="9" transform="rotate(216)"/><ellipse cx="0" cy="-9" rx="5.5" ry="9" transform="rotate(288)"/></g><circle class="ct" r="3.6"/></symbol>
 <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
@@ -164,7 +156,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
     <p class="lede">I’m a BS Computer Science student at Pamantasan ng Lungsod ng Pasig. I build clean, easy-to-use interfaces and care about every detail, which is why I’m also aspiring to be a QA tester. I’m open for OJT from January to March, in front-end or data-focused work, and I’m excited to try new things.</p>
     <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn line" href="resume.pdf" download="Julia-Ashley-Onda-Resume.pdf">Download resume</a></div>
   </div>
-  <!-- The drawing: a pen-tool curve (the designer's basic tool) growing into flowers. -->
   <div class="art">
     <div class="portrait pin">
       <img src="images/julia.jpg" alt="Julia Ashley Onda" style="object-position:50% 30%">
@@ -188,7 +179,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
 <section id="work"><div class="wrap">
   <div class="sh"><h2><svg class="mk" aria-hidden="true"><use href="#bloom"/></svg>Selected work</h2><p>Each project shows my role and three screens. Tap a small screen to switch, or the corner icon to open it full size.</p></div>
 
-  <!-- ===== PROJECT 1 ===== -->
   <article class="case">
     <div class="info"><h3>Demand Aggregation Recommender System</h3><div class="meta">Full-stack developer, Jun to Nov 2026</div>
       <p>A system that brings demand together using supervised machine learning.</p>
@@ -210,7 +200,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
     </div>
   </article>
 
-  <!-- ===== PROJECT 2 ===== -->
   <article class="case">
     <div class="info"><h3>Thesis Archiving and HTE Management</h3><div class="meta">Front-end developer, Jan to May 2026</div>
       <p>A desktop system for archiving theses and managing host training establishments (HTE).</p>
@@ -232,7 +221,6 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
     </div>
   </article>
 
-  <!-- ===== PROJECT 3 ===== -->
   <article class="case">
     <div class="info"><h3>Acadex: Student Marketplace System</h3><div class="meta">Front-end developer, Oct to Dec 2025</div>
       <p>The admin side of a student marketplace system.</p>
