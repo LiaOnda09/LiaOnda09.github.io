@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Julia Ashley Onda | UI Designer &amp; Front-End Developer</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23F5DCE2'/%3E%3Ctext x='13' y='23' text-anchor='middle' fill='%230E6B4F' font-family='ui-rounded,Trebuchet MS,cursive,sans-serif' font-weight='bold' font-size='21'%3EJ%3C/text%3E%3Cg transform='translate(22.5,21.5) scale(0.36)' fill='%230E6B4F'%3E%3Cellipse cy='-9' rx='5.5' ry='9'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle cx='22.5' cy='21.5' r='1.5' fill='%23F5DCE2'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%230E6B4F'/%3E%3Ctext x='13' y='23' text-anchor='middle' fill='%23FBF9F6' font-family='ui-rounded,Trebuchet MS,cursive,sans-serif' font-weight='bold' font-size='21'%3EJ%3C/text%3E%3Cg transform='translate(22.5,21.5) scale(0.36)' fill='%23F5DCE2'%3E%3Cellipse cy='-9' rx='5.5' ry='9'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(72)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(144)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(216)'/%3E%3Cellipse cy='-9' rx='5.5' ry='9' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle cx='22.5' cy='21.5' r='1.5' fill='%230E6B4F'/%3E%3C/svg%3E">
 <meta name="description" content="Portfolio of Julia Ashley Onda, a BS Computer Science student at PLP who designs interfaces first and then builds them.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,10 +81,10 @@ section{padding:clamp(3rem,7vw,5.5rem) 0;border-top:1px solid var(--line)}
 .cap b{color:var(--emerald);font-family:var(--serif);font-weight:600}
 .gallery>input:nth-of-type(1):checked~.c1,.gallery>input:nth-of-type(2):checked~.c2,.gallery>input:nth-of-type(3):checked~.c3{display:block}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:.8rem}
-.thumbs label{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:2/1;cursor:pointer;opacity:.65;background:#fff}
+.thumbs label{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;aspect-ratio:2/1;cursor:pointer;opacity:.55;filter:grayscale(20%) brightness(1.05);background:#fff}
 .thumbs img{width:100%;height:100%;object-fit:cover;display:block;font-size:.8rem}
 .gallery>input:nth-of-type(1):checked~.frame .s1,.gallery>input:nth-of-type(2):checked~.frame .s2,.gallery>input:nth-of-type(3):checked~.frame .s3{display:block}
-.gallery>input:nth-of-type(1):checked~.thumbs label:nth-child(1),.gallery>input:nth-of-type(2):checked~.thumbs label:nth-child(2),.gallery>input:nth-of-type(3):checked~.thumbs label:nth-child(3){border:2.5px solid var(--emerald);opacity:1}
+.gallery>input:nth-of-type(1):checked~.thumbs label:nth-child(1),.gallery>input:nth-of-type(2):checked~.thumbs label:nth-child(2),.gallery>input:nth-of-type(3):checked~.thumbs label:nth-child(3){border:2.5px solid var(--emerald);opacity:1;filter:none}
 .gallery>input:nth-of-type(1):focus-visible~.thumbs label:nth-child(1),.gallery>input:nth-of-type(2):focus-visible~.thumbs label:nth-child(2),.gallery>input:nth-of-type(3):focus-visible~.thumbs label:nth-child(3){outline:3px solid var(--emerald);outline-offset:2px}
 
 .about{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(2rem,6vw,5rem)}
@@ -124,7 +124,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem
 .hero>div:first-child>:nth-child(4){animation-delay:.3s}.hero>div:first-child>:nth-child(5){animation-delay:.4s}
 .portrait{animation:up 1s .15s ease-out both}
 .btn{transition:transform .2s,background .2s,color .2s}.btn:hover{transform:translateY(-2px)}
-.thumbs label{transition:opacity .2s,transform .2s}.thumbs label:hover{opacity:1;transform:translateY(-3px)}
+.thumbs label{transition:opacity .2s,filter .2s,transform .2s}.thumbs label:hover{opacity:1;filter:none;transform:translateY(-3px)}
 /* Hover effects (on computers) */
 nav a:not(.logo){position:relative}
 nav a:not(.logo):after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:var(--emerald);transform:scaleX(0);transform-origin:left;transition:transform .25s}
@@ -162,7 +162,7 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
     <h1 class="name">Julia Ashley Onda</h1>
     <p class="role">UI Designer &amp; Front-End Developer</p>
     <p class="lede">I’m a BS Computer Science student at Pamantasan ng Lungsod ng Pasig. I build clean, easy-to-use interfaces and care about every detail, which is why I’m also aspiring to be a QA tester. I’m open for OJT from January to March, in front-end or data-focused work, and I’m excited to try new things.</p>
-    <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn line" href="resume.pdf" download="Julia-Ashley-Onda-Resume.pdf">Download résumé</a></div>
+    <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn line" href="resume.pdf" download="Julia-Ashley-Onda-Resume.pdf">Download resume</a></div>
   </div>
   <!-- The drawing: a pen-tool curve (the designer's basic tool) growing into flowers. -->
   <div class="art">
@@ -280,7 +280,7 @@ nav a:not(.logo):hover:after{transform:scaleX(1)}
   </svg>
   <h2>Let’s work together.</h2>
   <p>I’m looking for an OJT placement from January to March, in front-end or data-focused work, based in Pasig, Metro Manila. I’m happy to learn on the job. Send me a message and I’ll reply soon.</p>
-  <div class="cta"><a class="btn" href="mailto:ondajuliaashleyc@gmail.com">ondajuliaashleyc@gmail.com</a><a class="btn line" href="tel:+639619050519">0961 905 0519</a><a class="btn line" href="https://github.com/LiaOnda09" rel="noopener">GitHub</a><a class="btn line" href="resume.pdf" download="Julia-Ashley-Onda-Resume.pdf">Download résumé (PDF)</a></div>
+  <div class="cta"><a class="btn" href="mailto:ondajuliaashleyc@gmail.com">ondajuliaashleyc@gmail.com</a><a class="btn line" href="tel:+639619050519">0961 905 0519</a><a class="btn line" href="https://github.com/LiaOnda09" rel="noopener">GitHub</a><a class="btn line" href="resume.pdf" download="Julia-Ashley-Onda-Resume.pdf">Download resume (PDF)</a></div>
 </div></div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Julia Ashley C. Onda</span><a href="#top">Back to top</a></div></footer>
